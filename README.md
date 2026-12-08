@@ -6,8 +6,13 @@ A CHIP-8 virtual machine built from scratch in C, with SDL2 for graphics renderi
 Emulates the CHIP-8 architecture: reads compiled ROM files (.ch8) and executes them exactly as original CHIP-8 hardware would — implementing the CPU's fetch-decode-execute cycle, memory-mapped registers, and a 64x32 pixel display.
 
 ## Demo
-![IBM Logo running on the emulator](<img width="1361" height="695" alt="chip8 IBM_Logo ch8" src="https://github.com/user-attachments/assets/b05f32e7-5616-4fb7-8107-278ac5da19cc" />
-)
+**IBM Logo ROM running:**
+<img width="1361" height="695" alt="ibm-logo" src="https://github.com/user-attachments/assets/12099247-bf4c-4ab5-9f35-cc7e197d0b9e" />
+
+**Tetris ROM running:**
+<img width="1361" height="694" alt="tetris" src="https://github.com/user-attachments/assets/30e7d8bf-2664-4e19-ba4c-f3f6caf2a4c2" />
+
+
 
 ## Features
 - Full opcode set implementation (35 CHIP-8 instructions)
